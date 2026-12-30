@@ -40,3 +40,7 @@ footer a { color: var(--text-grau); margin: 0 .6rem; }
 .danke { outline: none; }
 .danke p { margin: .4rem 0 0; }
 @media (max-width: 34rem) { body { padding-top: 1.5rem; } .karte { padding: 1.8rem 1.3rem; } .paar { grid-template-columns: 1fr; } .formular .knopf { width: 100%; } }
+
+/* Umfragen: umfrage/index.html, die Gestaltung der Fragen steht in umfrage.css */
+.breit { width: min(100%, 44rem); justify-content: flex-start; }
+.umf-logo { width: 140px; height: auto; margin: 0 auto 1.5rem; }

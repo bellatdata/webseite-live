@@ -3,6 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* /umfrage/<ID> ist keine Datei: Die Umfrageseite übernimmt und stellt die Adresse wieder her */
+(function () { var m = /^\/umfrage\/([A-Za-z0-9-]+)\/?$/.exec(location.pathname); if (m) location.replace('/umfrage/?id=' + m[1] + location.search.replace('?', '&')); })();
+</script>
 <title>Bellat Data Solutions GbR</title>
 <meta name="description" content="Bellat Data Solutions GbR, Wuppertal: Verwaltungssoftware, unter anderem für Fahrschulen. Unsere Webseite entsteht gerade.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
